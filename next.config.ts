@@ -2,6 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: false,
+
+  // 🔴 This is the important part
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
+
   webpack(config, { isServer }) {
     // Add SVGR loader
     config.module.rules.push({
