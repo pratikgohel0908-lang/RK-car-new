@@ -1,4 +1,5 @@
-import { useSidebar } from "context/SidebarContext";
+"use client"; // ⭐ VERY IMPORTANT
+import { useSidebar } from "@/components/layout/SidebarContext";
 import React from "react";
 
 const Backdrop: React.FC = () => {

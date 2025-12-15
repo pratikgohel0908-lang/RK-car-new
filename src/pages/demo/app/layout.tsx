@@ -1,7 +1,7 @@
 
 
-import { SidebarProvider } from 'context/SidebarContext';
-import { ThemeProvider } from 'context/ThemeContext';
+import { SidebarProvider } from '@/components/layout/SidebarContext';
+import { ThemeProvider } from '@/components/layout/ThemeContext';
 
 
 
