@@ -13,7 +13,7 @@ export default function LoginForm() {
   const [isChecked, setIsChecked] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsLoading(true);
     // Simulate login process
@@ -98,7 +98,6 @@ export default function LoginForm() {
                 name="email"
                 placeholder="you@example.com"
                 className="w-full px-4 py-3 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
-                required
               />
             </div>
 
@@ -112,7 +111,6 @@ export default function LoginForm() {
                   name="password"
                   placeholder="••••••••"
                   className="w-full px-4 py-3 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 pr-12"
-                  required
                 />
                 <button
                   type="button"

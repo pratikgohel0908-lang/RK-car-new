@@ -111,7 +111,7 @@ export default function Home({ cars }: HomeProps) {
                     selectsEnd
                     startDate={pickupDate}
                     endDate={returnDate}
-                    minDate={pickupDate}
+                    minDate={pickupDate ?? undefined}
                     placeholderText="Select return date"
                     className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 text-black"
                   />

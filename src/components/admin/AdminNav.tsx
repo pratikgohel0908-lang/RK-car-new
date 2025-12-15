@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 export default function AdminNav() {
   const router = useRouter();
 
-  const isActive = (pathname) => {
+  const isActive = (pathname: string) => {
     return router.pathname === pathname ? 'bg-gray-100 text-gray-900' : 'text-gray-600 hover:bg-gray-50';
   };
 

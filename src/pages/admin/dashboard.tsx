@@ -40,7 +40,7 @@ export default function Dashboard() {
   );
 }
 
-function DashboardCard({ title, value, icon }) {
+function DashboardCard({ title, value, icon }: { title: string, value: number, icon: React.ReactNode }) {
   return (
     <div className="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition-all duration-200 flex items-center gap-4">
       <div className="p-3 bg-gray-100 rounded-full">
@@ -54,7 +54,7 @@ function DashboardCard({ title, value, icon }) {
   );
 }
 
-function RecentBookings({ bookings }) {
+function RecentBookings({ bookings }: { bookings: any[] }) {
   return (
     <div className="bg-white p-6 rounded-2xl shadow-md overflow-x-auto">
       <h2 className="text-xl font-semibold mb-4">Recent Bookings</h2>

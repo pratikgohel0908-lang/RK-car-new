@@ -3,7 +3,7 @@ import React from 'react';
 interface ResponsiveWrapperProps {
   children: React.ReactNode;
   className?: string;
-  as?: keyof JSX.IntrinsicElements;
+  as?: keyof React.JSX.IntrinsicElements;
   maxWidth?: 'sm' | 'md' | 'lg' | 'xl' | '2xl' | '7xl';
   padding?: 'none' | 'sm' | 'md' | 'lg';
 }

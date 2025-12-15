@@ -17,12 +17,13 @@ export default function SignInForm() {
   });
   const [error, setError] = useState("");
 
-  const handleChange = (e) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>
+  ) => {
     e.preventDefault();
     setIsLoading(true);
     setError("");
@@ -43,13 +44,13 @@ export default function SignInForm() {
         router.push(result.url);
       }
     } catch (err) {
-      setError(err.message || "Login failed. Please try again.");
+      setError((err as Error).message || "Login failed. Please try again.");
     } finally {
       setIsLoading(false);
     }
   };
 
-  const handleSocialLogin = async (provider) => {
+  const handleSocialLogin = async (provider: string) => {
     setIsLoading(true);
     try {
       await signIn(provider, { callbackUrl: "/dashboard" });

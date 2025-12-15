@@ -1,6 +1,8 @@
-import clientPromise from '../../../lib/mongodb';
+import { clientPromise } from '@/lib/mongodb';
 
-export default async function handler(req, res) {
+import { NextApiRequest, NextApiResponse } from 'next';
+
+export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   try {
     const client = await clientPromise;
     const db = client.db('car_booking');
@@ -19,6 +21,6 @@ export default async function handler(req, res) {
     return res.status(405).json({ success: false, error: 'Method not allowed' });
   } catch (err) {
     console.error(err);
-    return res.status(500).json({ success: false, error: err.message });
+    return res.status(500).json({ success: false, error: (err as Error).message });
   }
 }
