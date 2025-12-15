@@ -1,6 +1,5 @@
-
-import { ThemeProvider } from '../../pages/demo/context/ThemeContext';
-import { SidebarProvider } from '../../pages/demo/context/SidebarContext';
+import { ThemeProvider } from  '../../context/ThemeContext';
+import { SidebarProvider } from '../../context/SidebarContext';
 import AdminNav from './AdminNav';
 import { useRouter } from 'next/router';
 
